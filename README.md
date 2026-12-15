@@ -18,3 +18,5 @@ Ilham Maulana Putra (26031554054)
 Agatha Kristinawati Himawan (26031554127)
 
 Muhammad Ivan (26031554133)
+
+***Untuk menggunakan aplikasi, ekstrak file .zip dari release.
