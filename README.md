@@ -10,6 +10,7 @@ Skyora merupakan aplikasi cuaca yang memuat berbagai informasi tentang cuaca sec
 
 
 Disusun untuk memenuhi Tugas Akhir Mata Kuliah Pemrograman Dasar — Program Studi Sains Data, Universitas Negeri Surabaya (2026):
+
 Selvya Ellen Anggraina (26031554044)
 Ilham Maulana Putra (26031554054)
 Agatha Kristinawati Himawan (26031554127)
